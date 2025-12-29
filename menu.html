@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore Cafe De Flora's unique menu featuring gourmet food, artisanal beverages, and vegan options in New Delhi.">
+    <title>Menu | Cafe De Flora</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">Cafe De Flora</a>
+            <button class="nav-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="menu.html" class="active">Menu</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="reviews.html">Reviews</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="reservations.html" class="btn-reserve">Reserve a Table</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="page-header-overlay"></div>
+        <div class="page-header-content">
+            <h1>Our Menu</h1>
+            <p>A culinary journey crafted with passion</p>
+        </div>
+    </section>
+
+    <!-- Menu Intro -->
+    <section class="menu-intro">
+        <div class="container">
+            <span class="section-label">Culinary Excellence</span>
+            <h2 class="section-title">Unique Flavors, Unforgettable Experiences</h2>
+            <p class="section-description">
+                At Cafe De Flora, every dish is a celebration of flavor. Our unique menu blends innovation with tradition, 
+                offering rich, delicious food that caters to every palate—including thoughtfully curated vegan options.
+            </p>
+            
+            <div class="menu-filters">
+                <button class="filter-btn active" data-filter="all">All Items</button>
+                <button class="filter-btn" data-filter="food">Food</button>
+                <button class="filter-btn" data-filter="beverages">Beverages</button>
+                <button class="filter-btn" data-filter="vegan">🌱 Vegan Options</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Food Menu Section -->
+    <section id="food" class="menu-section">
+        <div class="container">
+            <div class="menu-category-header">
+                <h2>Gourmet Food</h2>
+                <p>Artisanal dishes crafted to perfection</p>
+            </div>
+            
+            <div class="menu-grid" data-category="food">
+                <div class="menu-item">
+                    <div class="menu-item-image">
+                        <img src="menu/food/146dcf9607900734235a0998cdbd0e5d.avif" alt="Gourmet Dish" loading="lazy">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Signature Brunch Platter</h3>
+                        <p>A delightful assortment of our finest morning selections</p>
+                        <span class="menu-tag">Popular</span>
+                    </div>
+                </div>
+                
+                <div class="menu-item">
+                    <div class="menu-item-image">
+                        <img src="menu/food/292542249fc79d4cb1ea3d2c855262b1.avif" alt="Gourmet Dish" loading="lazy">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Artisan Sandwich Collection</h3>
+                        <p>Handcrafted sandwiches with premium ingredients</p>
+                        <span class="menu-tag">Chef's Choice</span>
+                    </div>
+                </div>
+                
+                <div class="menu-item vegan">
+                    <div class="menu-item-image">
+                        <img src="menu/food/36a46fae4ec6db949d180db4ebfc80cc.avif" alt="Vegan Dish" loading="lazy">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Garden Fresh Bowl</h3>
+                        <p>Vibrant plant-based creation bursting with flavors</p>
+                        <span class="menu-tag vegan-tag">🌱 Vegan</span>
+                    </div>
+                </div>
+                
+                <div class="menu-item">
+                    <div class="menu-item-image">
+                        <img src="menu/food/3e79d6896489e99484b388f7078ba8b9.avif" alt="Gourmet Dish" loading="lazy">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Classic Pasta Selection</h3>
+                        <p>Rich, creamy pasta dishes made to perfection</p>
+                    </div>
+                </div>
+                
+                <div class="menu-item">
+                    <div class="menu-item-image">
+                        <img src="menu/food/478751b7aa01d562179d86f4e1bd4c8e.avif" alt="Gourmet Dish" loading="lazy">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Gourmet Pizza</h3>
+                        <p>Wood-fired pizza with artisanal toppings</p>
+                        <span class="menu-tag">Bestseller</span>
+                    </div>
+                </div>
+                
+                <div class="menu-item">
+                    <div class="menu-item-image">
+                        <img src="menu/food/78fd8576345d7ec18cbc2dbc8d165188.avif" alt="Gourmet Dish" loading="lazy">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Deluxe Burger Stack</h3>
+                        <p>Juicy, flavorful burgers with signature sauces</p>
+                    </div>
+                </div>
+                
+                <div class="menu-item vegan">
+                    <div class="menu-item-image">
+                        <img src="menu/food/7c8e288fb7760f36ae336a1a901d1d5a.avif" alt="Vegan Dish" loading="lazy">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Plant-Based Delight</h3>
+                        <p>Innovative vegan dish that surprises and satisfies</p>
+                        <span class="menu-tag vegan-tag">🌱 Vegan</span>
+                    </div>
+                </div>
+                
+                <div class="menu-item">
+                    <div class="menu-item-image">
+                        <img src="menu/food/89a8101436511222e70dffc21470e5b0.avif" alt="Gourmet Dish" loading="lazy">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Seafood Special</h3>
+                        <p>Fresh catch prepared with aromatic herbs</p>
+                    </div>
+                </div>
+                
+                <div class="menu-item">
+                    <div class="menu-item-image">
+                        <img src="menu/food/8a9cc919e7049a4e97c4e17500ce2cb9.avif" alt="Gourmet Dish" loading="lazy">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Continental Feast</h3>
+                        <p>An exquisite blend of international flavors</p>
+                    </div>
+                </div>
+                
+                <div class="menu-item">
+                    <div class="menu-item-image">
+                        <img src="menu/food/a8a59ef2e83705b2ecbea8fc8842e8d6.avif" alt="Gourmet Dish" loading="lazy">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Grilled Perfection</h3>
+                        <p>Expertly grilled meats with seasonal sides</p>
+                    </div>
+                </div>
+                
+                <div class="menu-item">
+                    <div class="menu-item-image">
+                        <img src="menu/food/aef0af43dc00ca5f6f808e4b63a26f90.avif" alt="Dessert" loading="lazy">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Decadent Desserts</h3>
+                        <p>Sweet masterpieces to end your meal perfectly</p>
+                        <span class="menu-tag">Popular</span>
+                    </div>
+                </div>
+                
+                <div class="menu-item">
+                    <div class="menu-item-image">
+                        <img src="menu/food/c4ed870d3e3cc300a6e917d24787fb65.avif" alt="Gourmet Dish" loading="lazy">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Breakfast Classics</h3>
+                        <p>Start your day with our hearty breakfast options</p>
+                    </div>
+                </div>
+                
+                <div class="menu-item">
+                    <div class="menu-item-image">
+                        <img src="menu/food/ce278fbc7ba4e0fd918fdb53c6e312af.avif" alt="Gourmet Dish" loading="lazy">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Savory Crepes</h3>
+                        <p>Delicate crepes with gourmet fillings</p>
+                    </div>
+                </div>
+                
+                <div class="menu-item">
+                    <div class="menu-item-image">
+                        <img src="menu/food/dae6584bc55da6f6874b1d56f0dbcec1.avif" alt="Gourmet Dish" loading="lazy">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Asian Fusion Bowl</h3>
+                        <p>Bold flavors from the East meet Western finesse</p>
+                    </div>
+                </div>
+                
+                <div class="menu-item">
+                    <div class="menu-item-image">
+                        <img src="menu/food/dc1f663b861f359d8eecc55a634545bc.avif" alt="Gourmet Dish" loading="lazy">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Salad Symphony</h3>
+                        <p>Fresh, crisp salads with house-made dressings</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Beverages Menu Section -->
+    <section id="beverages" class="menu-section beverages-section">
+        <div class="container">
+            <div class="menu-category-header">
+                <h2>Fine Beverages</h2>
+                <p>Handcrafted drinks to complement your meal</p>
+            </div>
+            
+            <div class="menu-grid" data-category="beverages">
+                <div class="menu-item">
+                    <div class="menu-item-image">
+                        <img src="menu/Beverages/1924abaefa2fbee2396829abc42f7382.avif" alt="Beverage" loading="lazy">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Signature Coffee Blend</h3>
+                        <p>Expertly roasted beans brewed to perfection</p>
+                        <span class="menu-tag">Popular</span>
+                    </div>
+                </div>
+                
+                <div class="menu-item">
+                    <div class="menu-item-image">
+                        <img src="menu/Beverages/39bce147f0865062594d1f98cd19b23c.avif" alt="Beverage" loading="lazy">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Artisan Tea Collection</h3>
+                        <p>Premium loose-leaf teas from around the world</p>
+                    </div>
+                </div>
+                
+                <div class="menu-item">
+                    <div class="menu-item-image">
+                        <img src="menu/Beverages/413df726ee55cf70b37453b2482c7f94.avif" alt="Beverage" loading="lazy">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Fresh Juice Bar</h3>
+                        <p>Cold-pressed juices bursting with vitamins</p>
+                        <span class="menu-tag vegan-tag">🌱 Vegan</span>
+                    </div>
+                </div>
+                
+                <div class="menu-item">
+                    <div class="menu-item-image">
+                        <img src="menu/Beverages/5777313d451c4ba21bce80af5e28da8d.avif" alt="Beverage" loading="lazy">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Specialty Smoothies</h3>
+                        <p>Nutrient-rich blends for a healthy boost</p>
+                    </div>
+                </div>
+                
+                <div class="menu-item">
+                    <div class="menu-item-image">
+                        <img src="menu/Beverages/5caab3c905850a2b632d94c88e1d1a59.avif" alt="Beverage" loading="lazy">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Mocktail Magic</h3>
+                        <p>Creative non-alcoholic cocktails with flair</p>
+                        <span class="menu-tag">Chef's Choice</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Special Dietary Info -->
+    <section class="dietary-info">
+        <div class="container">
+            <div class="dietary-grid">
+                <div class="dietary-card">
+                    <div class="dietary-icon">🌱</div>
+                    <h3>Vegan Options</h3>
+                    <p>We proudly offer a thoughtfully curated selection of plant-based dishes that don't compromise on flavor or creativity.</p>
+                </div>
+                
+                <div class="dietary-card">
+                    <div class="dietary-icon">🌾</div>
+                    <h3>Dietary Accommodations</h3>
+                    <p>Have special dietary needs? Our chefs are happy to accommodate allergies and preferences. Just ask!</p>
+                </div>
+                
+                <div class="dietary-card">
+                    <div class="dietary-icon">⭐</div>
+                    <h3>Seasonal Specials</h3>
+                    <p>Our menu evolves with the seasons, featuring limited-time creations that showcase the best ingredients available.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Ready to Taste Excellence?</h2>
+            <p>Reserve your table and experience our unique menu in person</p>
+            <div class="cta-buttons">
+                <a href="reservations.html" class="btn btn-primary btn-large">Reserve a Table</a>
+                <a href="contact.html" class="btn btn-secondary btn-large">Contact Us</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Cafe De Flora</h3>
+                    <p>Where taste meets timeless elegance</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook">📘</a>
+                        <a href="https://www.instagram.com/cafedefloraindia/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">📷</a>
+                        <a href="#" aria-label="Twitter">🐦</a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="reviews.html">Reviews</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="reservations.html">Reservations</a></li>
+                        <li><a href="#">Private Events</a></li>
+                        <li><a href="#">Catering</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <p>Shop No-24 & 25, Santushti Shopping Complex<br>New Delhi, Delhi 110021</p>
+                    <p>Phone: <a href="tel:+918882927513">088829 27513</a></p>
+                    <p>Open Daily • Closes at 9:30 PM</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Cafe De Flora. All rights reserved. | Crafted with passion in New Delhi</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Cafe De Flora. Visit us at Santushti Shopping Complex, New Delhi. Phone: 088829 27513. Open daily.">
+    <title>Contact Us | Cafe De Flora</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">Cafe De Flora</a>
+            <button class="nav-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="reviews.html">Reviews</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+                <li><a href="reservations.html" class="btn-reserve">Reserve a Table</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="page-header-overlay"></div>
+        <div class="page-header-content">
+            <h1>Get in Touch</h1>
+            <p>We'd love to hear from you</p>
+        </div>
+    </section>
+
+    <!-- Contact Info -->
+    <section class="contact-info-section">
+        <div class="container">
+            <span class="section-label">Visit Us</span>
+            <h2 class="section-title">Find Us Here</h2>
+            
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <div class="contact-icon">📍</div>
+                    <h3>Location</h3>
+                    <p>Shop No-24 & 25<br>
+                    Santushti Shopping Complex<br>
+                    Opp. Samrat Hotel<br>
+                    New Delhi, Delhi 110021</p>
+                    <a href="https://maps.app.goo.gl/PL00Xxmz8RcMgiIR" target="_blank" class="contact-link">Get Directions →</a>
+                </div>
+                
+                <div class="contact-card">
+                    <div class="contact-icon">📞</div>
+                    <h3>Phone</h3>
+                    <p>Give us a call for reservations,<br>
+                    inquiries, or just to say hello</p>
+                    <a href="tel:+918882927513" class="contact-link phone-large">088829 27513</a>
+                    <p class="contact-note">Click to call</p>
+                </div>
+                
+                <div class="contact-card">
+                    <div class="contact-icon">🕐</div>
+                    <h3>Opening Hours</h3>
+                    <div class="hours-list">
+                        <div class="hours-row">
+                            <span class="day">Monday - Sunday</span>
+                            <span class="time">Open Daily</span>
+                        </div>
+                        <div class="hours-row">
+                            <span class="day">Closing Time</span>
+                            <span class="time">9:30 PM</span>
+                        </div>
+                    </div>
+                    <p class="contact-note">Kitchen closes 30 min before</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="map-section">
+        <div class="container">
+            <h2>Our Location</h2>
+            <p class="map-description">Located in the prestigious Santushti Shopping Complex, opposite Samrat Hotel</p>
+            <div class="map-container">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3502.0823!2d77.2089!3d28.6139!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjjCsDM2JzUwLjAiTiA3N8KwMTInMzIuMCJF!5e0!3m2!1sen!2sin!4v1234567890"
+                    width="100%" 
+                    height="500" 
+                    style="border:0;" 
+                    allowfullscreen="" 
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+            <div class="map-actions">
+                <a href="https://maps.app.goo.gl/PL00Xxmz8RcMgiIR" target="_blank" class="btn btn-primary">Open in Google Maps</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section class="contact-form-section">
+        <div class="container">
+            <div class="form-intro">
+                <span class="section-label">Send Us a Message</span>
+                <h2 class="section-title">We're Here to Help</h2>
+                <p class="section-description">
+                    Have a question, special request, or feedback? Fill out the form below and we'll get back to you as soon as possible.
+                </p>
+            </div>
+            
+            <form class="contact-form" id="contactForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="name">Your Name *</label>
+                        <input type="text" id="name" name="name" required placeholder="John Doe">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="email" required placeholder="john@example.com">
+                    </div>
+                </div>
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" placeholder="+91 98765 43210">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="subject">Subject *</label>
+                        <select id="subject" name="subject" required>
+                            <option value="">Select a subject</option>
+                            <option value="reservation">Reservation Inquiry</option>
+                            <option value="event">Private Event</option>
+                            <option value="catering">Catering Services</option>
+                            <option value="feedback">Feedback</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="message">Your Message *</label>
+                    <textarea id="message" name="message" rows="6" required placeholder="Tell us how we can help you..."></textarea>
+                </div>
+                
+                <div class="form-submit">
+                    <button type="submit" class="btn btn-primary btn-large">Send Message</button>
+                    <p class="form-note">We typically respond within 24 hours</p>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Quick Contact Options -->
+    <section class="quick-contact">
+        <div class="container">
+            <h2>Other Ways to Reach Us</h2>
+            
+            <div class="quick-contact-grid">
+                <div class="quick-contact-card">
+                    <div class="quick-icon">💬</div>
+                    <h3>WhatsApp</h3>
+                    <p>Quick questions? Message us on WhatsApp for instant replies</p>
+                    <a href="https://wa.me/918882927513" target="_blank" class="btn btn-secondary">Chat on WhatsApp</a>
+                </div>
+                
+                <div class="quick-contact-card">
+                    <div class="quick-icon">📧</div>
+                    <h3>Email</h3>
+                    <p>For detailed inquiries, send us an email and we'll respond promptly</p>
+                    <a href="mailto:info@cafedeflora.com" class="btn btn-secondary">Send Email</a>
+                </div>
+                
+                <div class="quick-contact-card">
+                    <div class="quick-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="2"/>
+                            <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="2"/>
+                            <circle cx="18" cy="6" r="1.5" fill="currentColor"/>
+                        </svg>
+                    </div>
+                    <h3>Instagram</h3>
+                    <p>Follow us for updates, special offers, and behind-the-scenes content</p>
+                    <a href="https://www.instagram.com/cafedefloraindia/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Follow on Instagram</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Directions -->
+    <section class="directions-section">
+        <div class="container">
+            <span class="section-label">How to Reach</span>
+            <h2 class="section-title">Getting Here</h2>
+            
+            <div class="directions-grid">
+                <div class="direction-card">
+                    <div class="direction-icon">🚗</div>
+                    <h3>By Car</h3>
+                    <p>Ample parking available at Santushti Shopping Complex. Enter from Chanakya Puri Road. We're located opposite the Samrat Hotel.</p>
+                </div>
+                
+                <div class="direction-card">
+                    <div class="direction-icon">🚇</div>
+                    <h3>By Metro</h3>
+                    <p>Nearest metro station: Lok Kalyan Marg (Yellow Line). Take an auto or cab from there - approximately 10 minutes away.</p>
+                </div>
+                
+                <div class="direction-card">
+                    <div class="direction-icon">🚕</div>
+                    <h3>By Cab/Auto</h3>
+                    <p>Tell the driver "Santushti Shopping Complex, opposite Samrat Hotel" or share our Google Maps location link for precise directions.</p>
+                </div>
+                
+                <div class="direction-card">
+                    <div class="direction-icon">📍</div>
+                    <h3>Nearby Landmarks</h3>
+                    <p>Opposite Samrat Hotel, near Chanakya Puri diplomatic enclave. Close to Nehru Park and India Habitat Centre.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Ready to Visit?</h2>
+            <p>Reserve your table and experience Cafe De Flora</p>
+            <div class="cta-buttons">
+                <a href="reservations.html" class="btn btn-primary btn-large">Reserve a Table</a>
+                <a href="tel:+918882927513" class="btn btn-secondary btn-large">Call Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Cafe De Flora</h3>
+                    <p>Where taste meets timeless elegance</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook">📘</a>
+                        <a href="https://www.instagram.com/cafedefloraindia/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">📷</a>
+                        <a href="#" aria-label="Twitter">🐦</a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="reviews.html">Reviews</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="reservations.html">Reservations</a></li>
+                        <li><a href="#">Private Events</a></li>
+                        <li><a href="#">Catering</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <p>Shop No-24 & 25, Santushti Shopping Complex<br>New Delhi, Delhi 110021</p>
+                    <p>Phone: <a href="tel:+918882927513">088829 27513</a></p>
+                    <p>Open Daily • Closes at 9:30 PM</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Cafe De Flora. All rights reserved. | Crafted with passion in New Delhi</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
